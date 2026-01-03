@@ -1,0 +1,40 @@
+name: souqna
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  device_frame: ^1.4.0
+  flutter:
+    sdk: flutter
+  fluttertoast: ^9.0.0
+  intl: ^0.20.2
+  path: ^1.9.1
+  provider: ^6.1.5+1
+  sqflite_common_ffi: ^2.3.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+  - assets/images/logo1.png
+  - assets/images/logo.png
+  - assets/images/food.png
+  - assets/images/beauty.png
+  - assets/images/handmade.png
+  - assets/images/crafts.png
+  - assets/images/books.png
+  - assets/images/mango.png
+  - assets/images/cup.png
+  - assets/images/bites.png
+  - assets/images/amore.png
+  - assets/images/cake.png
+  - assets/images/petite.png
